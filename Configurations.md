@@ -1,4 +1,4 @@
-| Development Board | Display | Normal<br>(configNormal.ini) | Small<br>(configSmall.ini) | Small HUB75<br>(configSmallHub75.ini) | Small no I2S<br>(configSmallNoI2S.ini) | Small Ulanzi TC001<br>(configUlanzi.ini) |
+| Development Board | Display | Normal<br>(configNormal.ini) | Small<br>(configSmall.ini) | Tiny<br>(configTiny.ini) | Small no I2S<br>(configSmallNoI2S.ini) | Small Ulanzi TC001<br>(configUlanzi.ini) |
 | - | - | - | - | - | - | - |
 | Adafruit ESP32 Feather V2 | LED matrix | X | - | - | - | - |
 | Adafruit MatrixPortal S3 | HUB75 panel | X | - | - | - | - |
