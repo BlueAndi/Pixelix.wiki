@@ -13,3 +13,13 @@
 | Ulanzi TC001 | LED Matrix | - | - | - | - | X |
 | WEMOS Lolin S2 Mini | LED Matrix | - | - | - | X | - |
 
+***
+
+The table shows the focus of the different configurations.
+| Configuration | Dual-Core (not ESP32-S2) | Single-Core | 4 MB flash | 8/16 MB flash |
+| - | - | - | - | - |
+| Normal<br>(configNormal.ini) | X | - | - | X |
+| Small<br>(configSmall.ini) | - | - | X | - |
+| Small HUB75<br>(configSmallHub75.ini) | - | - | X | - |
+| Small no I2S<br>(configSmallNoI2S.ini) | - | X | X | - |
+| Small Ulanzi TC001<br>(configUlanzi.ini) | X | - | X | - |
